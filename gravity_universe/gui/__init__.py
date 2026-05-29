@@ -1,0 +1,2 @@
+from gravity_universe.gui.control_panel import ControlPanel
+from gravity_universe.gui.metrics_frame import MetricsFrame
